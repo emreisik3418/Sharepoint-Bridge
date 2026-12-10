@@ -1,0 +1,198 @@
+{
+  "ReportCatalog": {
+    "Reports": [
+      {
+        "Name": "GunlukTakipRaporuBolgeler",
+        "FileNameContains": "GunlukTakipRaporuBolgeler",
+        "Targets": [
+          { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Günlük Takip Raporu_Bölgeler.pdf" },
+          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Bölgeler.pdf" }
+        ]
+      },
+      {
+        "Name": "GunlukTakipRaporuKurumsalSubeler",
+        "FileNameContains": "GunlukTakipRaporuKurumsalSubeler",
+        "Targets": [
+          { "WebPath": "Performans", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Kurumsal Şubeler.pdf" },
+          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Kurumsal Şubeler.pdf" }
+        ]
+      },
+      {
+        "Name": "GunlukTakipRaporuOzelSubeler",
+        "FileNameContains": "GunlukTakipRaporuOzelSubeler",
+        "Targets": [
+          { "WebPath": "Performans", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Özel Şubeler.pdf" },
+          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Özel Şubeler.pdf" }
+        ]
+      },
+      {
+        "Name": "GunlukTakipRaporuTicariMerkezler",
+        "FileNameContains": "GunlukTakipRaporuTicariMerkezler",
+        "Targets": [
+          { "WebPath": "Performans", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Ticari Merkez.pdf" },
+          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Ticari Merkez.pdf" }
+        ]
+      },
+      {
+        "Name": "BolgelerCBveRM",
+        "FileNameContains": "BolgelerCBveRM",
+        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Bölgeler ÇB ve RM Raporu.pdf" } ]
+      },
+      {
+        "Name": "AktifMusteriKucuk",
+        "FileNameContains": "AktifMusteriKucuk",
+        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Aktif Müşteri Küçük 7500.pdf" } ]
+      },
+      {
+        "Name": "BolgeHedefOnemliKalemler",
+        "FileNameContains": "BolgeHedefOnemliKalemler",
+        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Bölge - Hedef Önemli Kalemler.pdf" } ]
+      },
+      {
+        "Name": "KrediPerformansRaporu",
+        "FileNameContains": "KrediPerformansRaporu",
+        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Kredi Performans Raporu.pdf" } ]
+      },
+      {
+        "Name": "OzetPerformansRaporu",
+        "FileNameContains": "OzetPerformansRaporu",
+        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Özet Performans Raporu.pdf" } ]
+      },
+      {
+        "Name": "SegmentBazindaTLVadesizRaporu",
+        "Enabled": false,
+        "Description": "TODO: Eski kodda adı var ama acquirePathPerformans'ta klasörü yok. Klasörü netleşince Path girip Enabled=true yapın.",
+        "FileNameContains": "SegmentBazindaTLVadesizRaporu",
+        "Targets": [ { "WebPath": "Performans", "Path": "TODO: klasör belirsiz", "FileName": "Segment Bazında TL Vadesiz Raporu.pdf" } ]
+      },
+      {
+        "Name": "SiniflamaSonuclariBireyselveKarma",
+        "FileNameContains": "SiniflamaSonuclariBireyselveKarma",
+        "Targets": [ { "WebPath": "Performans", "Path": "/BireyselveKarmaSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Bireysel,Karma).pdf" } ]
+      },
+      {
+        "Name": "SiniflamaSonuclariKurumsal",
+        "FileNameContains": "SiniflamaSonuclariKurumsal",
+        "Targets": [ { "WebPath": "Performans", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Kurumsal).pdf" } ]
+      },
+      {
+        "Name": "SiniflamaSonuclariTicari",
+        "FileNameContains": "SiniflamaSonuclariTicari",
+        "Targets": [ { "WebPath": "Performans", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Ticari).pdf" } ]
+      },
+      {
+        "Name": "SiniflamaSonuclariOzel",
+        "FileNameContains": "SiniflamaSonuclariOzel",
+        "Targets": [ { "WebPath": "Performans", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Özel).pdf" } ]
+      },
+
+      {
+        "Name": "BolgeRaporu",
+        "FileNameContains": "BolgeRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_BolgeRaporu", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "KurumsalSubelerRaporu",
+        "FileNameContains": "KurumsalSubelerRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_KurumsalSubelerRaporu", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "TicariSubelerRaporu",
+        "FileNameContains": "TicariSubelerRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_TicariSubelerRaporu", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "OzelSubelerRaporu",
+        "FileNameContains": "OzelSubelerRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_OzelSubelerRaporu", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "GunlukMusteriBilgileriAnalizi",
+        "FileNameContains": "GunlukMusteriBilgileriAnalizi",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_GunlukMusteriBilgileriAnalizi", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "GunlukOzetKarlilik",
+        "FileNameContains": "GunlukOzetKarlilik",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_GunlukOzetKarlilik", "FileName": "{p0}_İş Birimleri Günlük Özet Karlılık.pdf" } ]
+      },
+      {
+        "Name": "KrediMevduatSahaGelisimOzeti",
+        "FileNameContains": "KrediMevduatSahaGelisimOzeti",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_KrediMevduatSahaGelisimOzeti", "FileName": "{p0}_Kredi-Mevduat Saha Gelişim Özeti.pdf" } ]
+      },
+      {
+        "Name": "BolgelerKurumsalTicariOzelSubelerBazindaRaporu",
+        "FileNameContains": "BolgelerKurumsalTicariOzelSubelerBazindaRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_BolgelerKurumsalTicariOzelSubelerBazindaRaporu", "FileName": "{p0}_Bölgeler_Ticari Merkezler_Kurumsal - Özel Şubeler Bazında Haftalık Gelişim Raporu.pdf" } ]
+      },
+      {
+        "Name": "IsBirimleriHaftalikGelisim",
+        "Description": "Eski kodda 'Haftalik' kuralı önce geldiği için özel ad ('{p0}_İş Birimleri Haftalık Gelişim.pdf') hiç kullanılmıyordu; mevcut davranış korunuyor.",
+        "FileNameContains": "IsBirimleriHaftalikGelisim",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_IsBirimleriHaftalikGelisim", "FileName": "{p0}_{p2}_{p3}" } ]
+      },
+      {
+        "Name": "IsBirimleriAylikGelisim",
+        "FileNameContains": "IsBirimleriAylikGelisim",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_IsBirimleriAylikGelisim", "FileName": "{p0}_İş Birimleri Aylık Gelişim.pdf" } ]
+      },
+      {
+        "Name": "StratejikUrunPrimleri",
+        "FileNameContains": "StratejikUrunPrimleri",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_StratejikUrunPrimleri", "FileName": "{p0}_Stratejik Ürün Primleri.pdf" } ]
+      },
+      {
+        "Name": "MusteriBazindaVadesizKrediRasyosuTicari",
+        "FileNameContains": "MusteriBazindaVadesizKrediRasyosuTicari",
+        "Description": "acquireName'in bu rapora ait kısmı ekran görüntülerinde görünmedi; varsayılan ad kuralı uygulandı.",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_MusteriBazindaVadesizKrediRasyosuTicari", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "MusteriBazindaVadesizKrediRasyosuKobi",
+        "FileNameContains": "MusteriBazindaVadesizKrediRasyosuKobi",
+        "Description": "acquireName'in bu rapora ait kısmı ekran görüntülerinde görünmedi; varsayılan ad kuralı uygulandı.",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_MusteriBazindaVadesizKrediRasyosuKobi", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "KayseriTicariMerkezVadeliMevduat",
+        "FileNameContains": "KayseriTicariMerkezVadeliMevduat",
+        "Description": "acquireName'in bu rapora ait kısmı ekran görüntülerinde görünmedi; varsayılan ad kuralı uygulandı.",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_KayseriTicariMerkezVadeliMevduat", "FileName": "{p0}_{p2}" } ]
+      },
+      {
+        "Name": "TLYPKredilerAnaparaKapamalari",
+        "FileNameContains": "TLYPKredilerAnaparaKapamalari",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_TLYPKredilerAnaparaKapamalari", "FileName": "{p0}_TL&YP Krediler- Anapara Kapamaları.pdf" } ]
+      },
+      {
+        "Name": "IhtiyacTTKHaftalikTrendRaporu",
+        "Description": "Eski kodda 'Haftalik' kuralı önce geldiği için özel ad ('{p0}_İhtiyaç - TTK Haftalık Trend Raporu.pdf') hiç kullanılmıyordu; mevcut davranış korunuyor.",
+        "FileNameContains": "IhtiyacTTKHaftalikTrendRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_IhtiyacTTKHaftalikTrendRaporu", "FileName": "{p0}_{p2}_{p3}" } ]
+      },
+
+      {
+        "Name": "SpreadPDFRaporu",
+        "Enabled": false,
+        "Description": "TODO: acquireName'de var, acquirePath'in ekran görüntüsünde görünmeyen kısmında olabilir.",
+        "FileNameContains": "SpreadPDFRaporu",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_SpreadPDFRaporu", "FileName": "{p0}_Spread Raporu.pdf" } ]
+      },
+      {
+        "Name": "StratejikAylikUrunPrimleri",
+        "Enabled": false,
+        "Description": "TODO: acquireName'de var, acquirePath'in ekran görüntüsünde görünmeyen kısmında olabilir.",
+        "FileNameContains": "StratejikAylikUrunPrimleri",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_StratejikAylikUrunPrimleri", "FileName": "{p0}_Aylık Stratejik Ürün Primleri.pdf" } ]
+      },
+      {
+        "Name": "VadeAraliklarinaGoreMevduatGelisimi",
+        "Enabled": false,
+        "Description": "TODO: acquireName'de var, acquirePath'in ekran görüntüsünde görünmeyen kısmında olabilir.",
+        "FileNameContains": "VadeAraliklarinaGoreMevduatGelisimi",
+        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_VadeAraliklarinaGoreMevduatGelisimi", "FileName": "{p0}_Vade Aralıklarına Göre Mevduat Gelişimi.pdf" } ]
+      }
+    ]
+  }
+}

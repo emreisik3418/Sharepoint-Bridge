@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5A267365-173F-42E7-94FB-75CD487554B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPrintingSharePointBridge.Core", "src\NPrintingSharePointBridge.Core\NPrintingSharePointBridge.Core.csproj", "{A9D34001-422B-41E5-BE35-3E1DA522A67D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPrintingSharePointBridge.Infrastructure", "src\NPrintingSharePointBridge.Infrastructure\NPrintingSharePointBridge.Infrastructure.csproj", "{8DD3F87B-3577-4563-AC69-5BB20DC43844}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPrintingSharePointBridge.Worker", "src\NPrintingSharePointBridge.Worker\NPrintingSharePointBridge.Worker.csproj", "{2F525244-8DA5-4AB0-8155-D4E885E67B99}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{ABB0A0F6-1286-49D0-99D2-2E460A856A07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPrintingSharePointBridge.Tests", "tests\NPrintingSharePointBridge.Tests\NPrintingSharePointBridge.Tests.csproj", "{86B61BDF-6BA5-4F6B-8C06-4C65F7FC5E8C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9D34001-422B-41E5-BE35-3E1DA522A67D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9D34001-422B-41E5-BE35-3E1DA522A67D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9D34001-422B-41E5-BE35-3E1DA522A67D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9D34001-422B-41E5-BE35-3E1DA522A67D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DD3F87B-3577-4563-AC69-5BB20DC43844}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DD3F87B-3577-4563-AC69-5BB20DC43844}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DD3F87B-3577-4563-AC69-5BB20DC43844}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DD3F87B-3577-4563-AC69-5BB20DC43844}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F525244-8DA5-4AB0-8155-D4E885E67B99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F525244-8DA5-4AB0-8155-D4E885E67B99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F525244-8DA5-4AB0-8155-D4E885E67B99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F525244-8DA5-4AB0-8155-D4E885E67B99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86B61BDF-6BA5-4F6B-8C06-4C65F7FC5E8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86B61BDF-6BA5-4F6B-8C06-4C65F7FC5E8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86B61BDF-6BA5-4F6B-8C06-4C65F7FC5E8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86B61BDF-6BA5-4F6B-8C06-4C65F7FC5E8C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A9D34001-422B-41E5-BE35-3E1DA522A67D} = {5A267365-173F-42E7-94FB-75CD487554B4}
+		{8DD3F87B-3577-4563-AC69-5BB20DC43844} = {5A267365-173F-42E7-94FB-75CD487554B4}
+		{2F525244-8DA5-4AB0-8155-D4E885E67B99} = {5A267365-173F-42E7-94FB-75CD487554B4}
+		{86B61BDF-6BA5-4F6B-8C06-4C65F7FC5E8C} = {ABB0A0F6-1286-49D0-99D2-2E460A856A07}
+	EndGlobalSection
+EndGlobal
