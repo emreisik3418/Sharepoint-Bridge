@@ -5,193 +5,767 @@
         "Name": "GunlukTakipRaporuBolgeler",
         "FileNameContains": "GunlukTakipRaporuBolgeler",
         "Targets": [
-          { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Günlük Takip Raporu_Bölgeler.pdf" },
-          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Bölgeler.pdf" }
+          {"WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Günlük Takip Raporu_Bölgeler.pdf"},
+          {"Required": false, "WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Takip Raporu_Bölgeler", "FileName": "{p0}_Günlük Takip Raporu_Bölgeler.pdf"}
         ]
       },
       {
         "Name": "GunlukTakipRaporuKurumsalSubeler",
         "FileNameContains": "GunlukTakipRaporuKurumsalSubeler",
         "Targets": [
-          { "WebPath": "Performans", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Kurumsal Şubeler.pdf" },
-          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Kurumsal Şubeler.pdf" }
+          {"WebPath": "Performans", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Kurumsal Şubeler.pdf"},
+          {"Required": false, "WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Takip Raporu_Kurumsal Şubeler", "FileName": "{p0}_Günlük Takip Raporu_Kurumsal Şubeler.pdf"}
         ]
       },
       {
         "Name": "GunlukTakipRaporuOzelSubeler",
         "FileNameContains": "GunlukTakipRaporuOzelSubeler",
         "Targets": [
-          { "WebPath": "Performans", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Özel Şubeler.pdf" },
-          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Özel Şubeler.pdf" }
+          {"WebPath": "Performans", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Özel Şubeler.pdf"},
+          {"Required": false, "WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Takip Raporu_Özel Şubeler", "FileName": "{p0}_Günlük Takip Raporu_Özel Şubeler.pdf"}
         ]
       },
       {
         "Name": "GunlukTakipRaporuTicariMerkezler",
         "FileNameContains": "GunlukTakipRaporuTicariMerkezler",
         "Targets": [
-          { "WebPath": "Performans", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Ticari Merkez.pdf" },
-          { "Enabled": false, "Required": false, "WebPath": "Standard", "Path": "TODO: acquirePath karşılığı görünmedi", "FileName": "{p0}_Günlük Takip Raporu_Ticari Merkez.pdf" }
+          {"WebPath": "Performans", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "Günlük Takip Raporu_Ticari Merkez.pdf"},
+          {"Required": false, "WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Takip Raporu_Ticari Merkez", "FileName": "{p0}_Günlük Takip Raporu_Ticari Merkez.pdf"}
         ]
       },
       {
         "Name": "BolgelerCBveRM",
         "FileNameContains": "BolgelerCBveRM",
-        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Bölgeler ÇB ve RM Raporu.pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Bölgeler ÇB ve RM Raporu.pdf"}
+        ]
       },
       {
         "Name": "AktifMusteriKucuk",
         "FileNameContains": "AktifMusteriKucuk",
-        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Aktif Müşteri Küçük 7500.pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Aktif Müşteri Küçük 7500.pdf"}
+        ]
       },
       {
         "Name": "BolgeHedefOnemliKalemler",
         "FileNameContains": "BolgeHedefOnemliKalemler",
-        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Bölge - Hedef Önemli Kalemler.pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Bölge - Hedef Önemli Kalemler.pdf"}
+        ]
       },
       {
         "Name": "KrediPerformansRaporu",
         "FileNameContains": "KrediPerformansRaporu",
-        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Kredi Performans Raporu.pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Kredi Performans Raporu.pdf"}
+        ]
       },
       {
         "Name": "OzetPerformansRaporu",
         "FileNameContains": "OzetPerformansRaporu",
-        "Targets": [ { "WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Özet Performans Raporu.pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/BolgePerformansRaporlari", "FileName": "Özet Performans Raporu.pdf"}
+        ]
       },
       {
         "Name": "SegmentBazindaTLVadesizRaporu",
         "Enabled": false,
-        "Description": "TODO: Eski kodda adı var ama acquirePathPerformans'ta klasörü yok. Klasörü netleşince Path girip Enabled=true yapın.",
+        "Description": "TODO: acquirePathPerformans bu rapor için null döndürüyor. service.properties'te path_SegmentBazindaTLVadesizRaporu=/BolgePerformansRaporlari/Segment Bazında TL Vadesiz Raporu var; hangi web path'e yüklendiği netleşince açın.",
         "FileNameContains": "SegmentBazindaTLVadesizRaporu",
-        "Targets": [ { "WebPath": "Performans", "Path": "TODO: klasör belirsiz", "FileName": "Segment Bazında TL Vadesiz Raporu.pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "TODO: acquirePathPerformans'ta yok", "FileName": "Segment Bazında TL Vadesiz Raporu.pdf"}
+        ]
       },
       {
         "Name": "SiniflamaSonuclariBireyselveKarma",
         "FileNameContains": "SiniflamaSonuclariBireyselveKarma",
-        "Targets": [ { "WebPath": "Performans", "Path": "/BireyselveKarmaSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Bireysel,Karma).pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/BireyselveKarmaSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Bireysel,Karma).pdf"}
+        ]
       },
       {
         "Name": "SiniflamaSonuclariKurumsal",
         "FileNameContains": "SiniflamaSonuclariKurumsal",
-        "Targets": [ { "WebPath": "Performans", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Kurumsal).pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Kurumsal).pdf"}
+        ]
       },
       {
         "Name": "SiniflamaSonuclariTicari",
         "FileNameContains": "SiniflamaSonuclariTicari",
-        "Targets": [ { "WebPath": "Performans", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Ticari).pdf" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Ticari).pdf"}
+        ]
       },
       {
         "Name": "SiniflamaSonuclariOzel",
         "FileNameContains": "SiniflamaSonuclariOzel",
-        "Targets": [ { "WebPath": "Performans", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Özel).pdf" } ]
-      },
-
-      {
-        "Name": "BolgeRaporu",
-        "FileNameContains": "BolgeRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_BolgeRaporu", "FileName": "{p0}_{p2}" } ]
-      },
-      {
-        "Name": "KurumsalSubelerRaporu",
-        "FileNameContains": "KurumsalSubelerRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_KurumsalSubelerRaporu", "FileName": "{p0}_{p2}" } ]
-      },
-      {
-        "Name": "TicariSubelerRaporu",
-        "FileNameContains": "TicariSubelerRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_TicariSubelerRaporu", "FileName": "{p0}_{p2}" } ]
-      },
-      {
-        "Name": "OzelSubelerRaporu",
-        "FileNameContains": "OzelSubelerRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_OzelSubelerRaporu", "FileName": "{p0}_{p2}" } ]
+        "Targets": [
+          {"WebPath": "Performans", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "{p0}_Sınıflama Sonuçları (Özel).pdf"}
+        ]
       },
       {
         "Name": "GunlukMusteriBilgileriAnalizi",
         "FileNameContains": "GunlukMusteriBilgileriAnalizi",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_GunlukMusteriBilgileriAnalizi", "FileName": "{p0}_{p2}" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Müşteri Bilgileri Analizi", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BolgeRaporu",
+        "FileNameContains": "BolgeRaporu",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Haftalık Gelişim Raporu_Bölgeler", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "KurumsalSubelerRaporu",
+        "FileNameContains": "KurumsalSubelerRaporu",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Haftalık Gelişim Raporu_Kurumsal Şubeler", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "TicariSubelerRaporu",
+        "FileNameContains": "TicariSubelerRaporu",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Haftalık Gelişim Raporu_Ticari Şubeler", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelSubelerRaporu",
+        "FileNameContains": "OzelSubelerRaporu",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Haftalık Gelişim Raporu_Özel Şubeler", "FileName": "{p0}_{p2}"}
+        ]
       },
       {
         "Name": "GunlukOzetKarlilik",
         "FileNameContains": "GunlukOzetKarlilik",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_GunlukOzetKarlilik", "FileName": "{p0}_İş Birimleri Günlük Özet Karlılık.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İş Birimleri Günlük Özet Karlılık", "FileName": "{p0}_İş Birimleri Günlük Özet Karlılık.pdf"}
+        ]
       },
       {
         "Name": "KrediMevduatSahaGelisimOzeti",
         "FileNameContains": "KrediMevduatSahaGelisimOzeti",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_KrediMevduatSahaGelisimOzeti", "FileName": "{p0}_Kredi-Mevduat Saha Gelişim Özeti.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Kredi-Mevduat Saha Gelişim Özeti", "FileName": "{p0}_Kredi-Mevduat Saha Gelişim Özeti.pdf"}
+        ]
       },
       {
         "Name": "BolgelerKurumsalTicariOzelSubelerBazindaRaporu",
         "FileNameContains": "BolgelerKurumsalTicariOzelSubelerBazindaRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_BolgelerKurumsalTicariOzelSubelerBazindaRaporu", "FileName": "{p0}_Bölgeler_Ticari Merkezler_Kurumsal - Özel Şubeler Bazında Haftalık Gelişim Raporu.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Bölgeler_Ticari Merkezler_Kurumsal - Özel Şubeler Bazında Haftalık Gelişim Raporu", "FileName": "{p0}_Bölgeler_Ticari Merkezler_Kurumsal - Özel Şubeler Bazında Haftalık Gelişim Raporu.pdf"}
+        ]
       },
       {
         "Name": "IsBirimleriHaftalikGelisim",
         "Description": "Eski kodda 'Haftalik' kuralı önce geldiği için özel ad ('{p0}_İş Birimleri Haftalık Gelişim.pdf') hiç kullanılmıyordu; mevcut davranış korunuyor.",
         "FileNameContains": "IsBirimleriHaftalikGelisim",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_IsBirimleriHaftalikGelisim", "FileName": "{p0}_{p2}_{p3}" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/İş Birimleri Haftalık Gelişim", "FileName": "{p0}_{p2}_{p3}"}
+        ]
       },
       {
         "Name": "IsBirimleriAylikGelisim",
         "FileNameContains": "IsBirimleriAylikGelisim",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_IsBirimleriAylikGelisim", "FileName": "{p0}_İş Birimleri Aylık Gelişim.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/İş Birimleri Aylık Gelişim", "FileName": "{p0}_İş Birimleri Aylık Gelişim.pdf"}
+        ]
       },
       {
         "Name": "StratejikUrunPrimleri",
         "FileNameContains": "StratejikUrunPrimleri",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_StratejikUrunPrimleri", "FileName": "{p0}_Stratejik Ürün Primleri.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Stratejik Ürün Primleri", "FileName": "{p0}_Stratejik Ürün Primleri.pdf"}
+        ]
+      },
+      {
+        "Name": "StratejikAylikUrunPrimleri",
+        "FileNameContains": "StratejikAylikUrunPrimleri",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Aylık Stratejik Ürün Primleri", "FileName": "{p0}_Aylık Stratejik Ürün Primleri.pdf"}
+        ]
+      },
+      {
+        "Name": "SpreadPDFRaporu",
+        "FileNameContains": "SpreadPDFRaporu",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Spread Raporu", "FileName": "{p0}_Spread Raporu.pdf"}
+        ]
+      },
+      {
+        "Name": "VadeAraliklarinaGoreMevduatGelisimi",
+        "FileNameContains": "VadeAraliklarinaGoreMevduatGelisimi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Vade Aralıklarına Göre Mevduat Gelişimi", "FileName": "{p0}_Vade Aralıklarına Göre Mevduat Gelişimi.pdf"}
+        ]
+      },
+      {
+        "Name": "MusteriBazindaVadesizKrediRasyosuKurumsal",
+        "FileNameContains": "MusteriBazindaVadesizKrediRasyosuKurumsal",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Müşteri Bazında Vadesiz - Kredi Rasyosu_Kurumsal", "FileName": "{p0}_{p2}"}
+        ]
       },
       {
         "Name": "MusteriBazindaVadesizKrediRasyosuTicari",
         "FileNameContains": "MusteriBazindaVadesizKrediRasyosuTicari",
-        "Description": "acquireName'in bu rapora ait kısmı ekran görüntülerinde görünmedi; varsayılan ad kuralı uygulandı.",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_MusteriBazindaVadesizKrediRasyosuTicari", "FileName": "{p0}_{p2}" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Müşteri Bazında Vadesiz - Kredi Rasyosu_Ticari", "FileName": "{p0}_{p2}"}
+        ]
       },
       {
         "Name": "MusteriBazindaVadesizKrediRasyosuKobi",
         "FileNameContains": "MusteriBazindaVadesizKrediRasyosuKobi",
-        "Description": "acquireName'in bu rapora ait kısmı ekran görüntülerinde görünmedi; varsayılan ad kuralı uygulandı.",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_MusteriBazindaVadesizKrediRasyosuKobi", "FileName": "{p0}_{p2}" } ]
-      },
-      {
-        "Name": "KayseriTicariMerkezVadeliMevduat",
-        "FileNameContains": "KayseriTicariMerkezVadeliMevduat",
-        "Description": "acquireName'in bu rapora ait kısmı ekran görüntülerinde görünmedi; varsayılan ad kuralı uygulandı.",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_KayseriTicariMerkezVadeliMevduat", "FileName": "{p0}_{p2}" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Müşteri Bazında Vadesiz - Kredi Rasyosu_KOBI", "FileName": "{p0}_{p2}"}
+        ]
       },
       {
         "Name": "TLYPKredilerAnaparaKapamalari",
         "FileNameContains": "TLYPKredilerAnaparaKapamalari",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_TLYPKredilerAnaparaKapamalari", "FileName": "{p0}_TL&YP Krediler- Anapara Kapamaları.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/TL-YP Krediler- Anapara Kapamaları", "FileName": "{p0}_TL&YP Krediler- Anapara Kapamaları.pdf"}
+        ]
       },
       {
         "Name": "IhtiyacTTKHaftalikTrendRaporu",
         "Description": "Eski kodda 'Haftalik' kuralı önce geldiği için özel ad ('{p0}_İhtiyaç - TTK Haftalık Trend Raporu.pdf') hiç kullanılmıyordu; mevcut davranış korunuyor.",
         "FileNameContains": "IhtiyacTTKHaftalikTrendRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_IhtiyacTTKHaftalikTrendRaporu", "FileName": "{p0}_{p2}_{p3}" } ]
-      },
-
-      {
-        "Name": "SpreadPDFRaporu",
-        "Enabled": false,
-        "Description": "TODO: acquireName'de var, acquirePath'in ekran görüntüsünde görünmeyen kısmında olabilir.",
-        "FileNameContains": "SpreadPDFRaporu",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_SpreadPDFRaporu", "FileName": "{p0}_Spread Raporu.pdf" } ]
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/İhtiyaç - TTK Haftalık Trend Raporu", "FileName": "{p0}_{p2}_{p3}"}
+        ]
       },
       {
-        "Name": "StratejikAylikUrunPrimleri",
-        "Enabled": false,
-        "Description": "TODO: acquireName'de var, acquirePath'in ekran görüntüsünde görünmeyen kısmında olabilir.",
-        "FileNameContains": "StratejikAylikUrunPrimleri",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_StratejikAylikUrunPrimleri", "FileName": "{p0}_Aylık Stratejik Ürün Primleri.pdf" } ]
+        "Name": "SegmentBazindaVadesizKrediRasyoGelisimi",
+        "FileNameContains": "SegmentBazindaVadesizKrediRasyoGelisimi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Segment Bazında Vadesiz-Kredi Rasyo Gelişimi", "FileName": "{p0}_{p2}"}
+        ]
       },
       {
-        "Name": "VadeAraliklarinaGoreMevduatGelisimi",
+        "Name": "IlBazindaVadeliMevduat",
+        "FileNameContains": "IlBazindaVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/İl Bazında TL Vadeli Mevduat Raporu", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "KrediKartiUyeIsyeri",
+        "FileNameContains": "KrediKartiUyeIsyeri",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Kredi Kartı ve Üye İşyeri Haftalık Gelir Raporu", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "KredilerSlaAnalizi",
+        "FileNameContains": "KredilerSlaAnalizi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Krediler SLA Analizi", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "MusteriIletisimMerkeziSlaAnalizi",
+        "FileNameContains": "MusteriIletisimMerkeziSlaAnalizi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Müşteri İletişim Merkezi SLA Analizi", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "TeknolojiOperasyonSlaAnalizi",
+        "FileNameContains": "TeknolojiOperasyonSlaAnalizi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/TEKNOLOJİ_OPERASYON_SLA_ANALİZİ", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "ApkoTLYPMevduatAraliklari",
+        "FileNameContains": "ApkoTLYPMevduatAraliklari",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/TL - YP Mevduat Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "FaizAraliklarinaGoreTicariKredilerAnalizi",
+        "FileNameContains": "FaizAraliklarinaGoreTicariKredilerAnalizi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Faiz Aralıklarına Göre TL - YP Ticari Krediler Analizi", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "FaizAraliklarinaGoreVadeliMevduatAnalizi",
+        "FileNameContains": "FaizAraliklarinaGoreVadeliMevduatAnalizi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Faiz Aralıklarına Göre TL - YP Vadeli Mevduat Analizi", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "HacimAraliklariTLYPVadesizMevduat",
+        "FileNameContains": "HacimAraliklariTLYPVadesizMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/HaftalikYonetimRaporlari/Hacim Aralıklarına Göre TL _YP Vadesiz Mevduat", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "MevduatGecismeAnalizi",
+        "FileNameContains": "MevduatGecismeAnalizi",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/AylikYonetimRaporlari/Mevduat Geçişme Analizi", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "ExecutiveSummary",
+        "FileNameContains": "ExecutiveSummary",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Executive Summary", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IsBirimiPerformansRaporu",
+        "FileNameContains": "IsBirimiPerformansRaporu",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İş Birimi Performans Gelişim Raporu", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GuneyEgeBolgeVadeliMevduat",
+        "FileNameContains": "GuneyEgeBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Güney Ege Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AdanaTicariMerkezVadeliMevduat",
+        "FileNameContains": "AdanaTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Adana Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AkdenizBolgeVadeliMevduat",
+        "FileNameContains": "AkdenizBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Akdeniz Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AksarayBolgeVadeliMevduat",
+        "FileNameContains": "AksarayBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Aksaray Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AnkaraBolgeVadeliMevduat",
+        "FileNameContains": "AnkaraBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Ankara Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AnkaraTicariMerkezVadeliMevduat",
+        "FileNameContains": "AnkaraTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Ankara Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AntalyaTicariMerkezVadeliMevduat",
+        "FileNameContains": "AntalyaTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Antalya Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AvrasyaTicariMerkezVadeliMevduat",
+        "FileNameContains": "AvrasyaTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Avrasya Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BaskentBolgeVadeliMevduat",
+        "FileNameContains": "BaskentBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Başkent Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BaskentKurumsalSubeVadeliMevduat",
+        "FileNameContains": "BaskentKurumsalSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Başkent Kurumsal Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BatiKaradenizBolgeVadeliMevduat",
+        "FileNameContains": "BatiKaradenizBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Batı Karadeniz Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BatiKurumsalSubeVadeliMevduat",
+        "FileNameContains": "BatiKurumsalSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Batı Kurumsal Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BursaBolgeVadeliMevduat",
+        "FileNameContains": "BursaBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Bursa Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BursaTicariMerkezVadeliMevduat",
+        "FileNameContains": "BursaTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Bursa Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BaskentTicariMerkezVadeliMevduat",
+        "FileNameContains": "BaskentTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Başkent Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "CukurovaBolgeVadeliMevduat",
+        "FileNameContains": "CukurovaBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Çukurova Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "DoguBolgeVadeliMevduat",
+        "FileNameContains": "DoguBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Doğu Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "KaradenizBolgeMevduat",
+        "FileNameContains": "KaradenizBolgeMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Karadeniz Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "DoguKurumsalSubeVadeliMevduat",
+        "FileNameContains": "DoguKurumsalSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Doğu Kurumsal Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "EgeBolgeVadeliMevduat",
+        "FileNameContains": "EgeBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Ege Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "EgeTicariMerkezVadeliMevduat",
+        "FileNameContains": "EgeTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Ege Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GalataTicariMerkezVadeliMevduat",
+        "FileNameContains": "GalataTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Galata Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GayrettepeTicariMerkezVadeliMevduat",
+        "FileNameContains": "GayrettepeTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Gayrettepe Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GaziantepTicariMerkezVadeliMevduat",
+        "FileNameContains": "GaziantepTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Gaziantep Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "KorfezTicariMerkezVadeliMevduat",
+        "FileNameContains": "KorfezTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Körfez Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GunesliTicariMerkezVadeliMevduat",
+        "FileNameContains": "GunesliTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Güneşli Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GuneydoguAnadoluBolgeVadeliMevduat",
+        "FileNameContains": "GuneydoguAnadoluBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Güneydoğu Anadolu Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AvrupaTicariMerkezVadeliMevduat",
+        "FileNameContains": "AvrupaTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Avrupa Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "ImesTicariMerkezVadeliMevduat",
+        "FileNameContains": "ImesTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İmes Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulKurumsalSubeVadeliMevduat",
+        "FileNameContains": "IstanbulKurumsalSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Kurumsal Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IzmirBolgeVadeliMevduat",
+        "FileNameContains": "IzmirBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İzmir Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IzmirTicariMerkezVadeliMevduat",
+        "FileNameContains": "IzmirTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İzmir Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulTicariMerkezVadeliMevduat",
+        "FileNameContains": "IstanbulTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OrtaAnadoluBolgeVadeliMevduat",
+        "FileNameContains": "OrtaAnadoluBolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Orta Anadolu Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelAnkaraSubeVadeliMevduat",
+        "FileNameContains": "OzelAnkaraSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Özel Bankacılık Ankara Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelBagdatCaddesiSubeVadeliMevduat",
+        "FileNameContains": "OzelBagdatCaddesiSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Özel Bankacılık Bağdat Caddesi Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelEtilerMerkezSubeVadeliMevduat",
+        "FileNameContains": "OzelEtilerMerkezSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Özel Bankacılık Etiler Merkez Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelIzmirSubeVadeliMevduat",
+        "FileNameContains": "OzelIzmirSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Özel Bankacılık İzmir Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelNisantasiSubeVadeliMevduat",
+        "FileNameContains": "OzelNisantasiSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Özel Bankacılık Nişantaşı Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "OzelYesilkoySubeVadeliMevduat",
+        "FileNameContains": "OzelYesilkoySubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Özel Bankacılık Yeşilköy Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "PlazaKurumsalSubeVadeliMevduat",
+        "FileNameContains": "PlazaKurumsalSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Plaza Kurumsal Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "BogaziciTicariMerkezVadeliMevduat",
+        "FileNameContains": "BogaziciTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Boğaziçi Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "SamsunTicariMerkezVadeliMevduat",
+        "FileNameContains": "SamsunTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Samsun Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AsyaTicariMerkezVadeliMevduat",
+        "FileNameContains": "AsyaTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Asya Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "AnadoluKurumsalSubeVadeliMevduat",
+        "FileNameContains": "AnadoluKurumsalSubeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Anadolu Kurumsal Şube TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "MarmaraTicariMerkezVadeliMevduat",
+        "FileNameContains": "MarmaraTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Marmara Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulAvrupa3BolgeVadeliMevduat",
+        "FileNameContains": "IstanbulAvrupa3BolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Avrupa 3 Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulAvrupa1BolgeVadeliMevduat",
+        "FileNameContains": "IstanbulAvrupa1BolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Avrupa 1 Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulAnadolu2VadeliMevduat",
+        "FileNameContains": "IstanbulAnadolu2VadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Anadolu 2 Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulAvrupa2BolgeVadeliMevduat",
+        "FileNameContains": "IstanbulAvrupa2BolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Avrupa 2 Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "IstanbulAnadolu1BolgeVadeliMevduat",
+        "FileNameContains": "IstanbulAnadolu1BolgeVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/İstanbul Anadolu 1 Bölge TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "KayseriTicariMerkezVadeliMevduat",
+        "FileNameContains": "KayseriTicariMerkezVadeliMevduat",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Kayseri Ticari Merkez TL-YP Vadeli Mevduat Hacim Aralıkları", "FileName": "{p0}_{p2}"}
+        ]
+      },
+      {
+        "Name": "GunlukSahaGelisimKurumsalSubeler",
         "Enabled": false,
-        "Description": "TODO: acquireName'de var, acquirePath'in ekran görüntüsünde görünmeyen kısmında olabilir.",
-        "FileNameContains": "VadeAraliklarinaGoreMevduatGelisimi",
-        "Targets": [ { "WebPath": "Standard", "Path": "TODO: service.properties -> path_VadeAraliklarinaGoreMevduatGelisimi", "FileName": "{p0}_Vade Aralıklarına Göre Mevduat Gelişimi.pdf" } ]
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "GunlukSahaGelisimKurumsalSubeler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Saha Gelişim_Kurumsal Şubeler", "FileName": "{p0}_Günlük Saha Gelişim_Kurumsal Şubeler.pdf"}
+        ]
+      },
+      {
+        "Name": "GunlukSahaGelisimBolgeler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "GunlukSahaGelisimBolgeler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Saha Gelişim_Bölgeler", "FileName": "{p0}_Günlük Saha Gelişim_Bölgeler.pdf"}
+        ]
+      },
+      {
+        "Name": "GunlukSahaGelisimOzelSubeler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "GunlukSahaGelisimOzelSubeler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Saha Gelişim_Özel Şubeler", "FileName": "{p0}_Günlük Saha Gelişim_Özel Şubeler.pdf"}
+        ]
+      },
+      {
+        "Name": "GunlukSahaGelisimTicariSubeler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "GunlukSahaGelisimTicariSubeler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/GunlukYonetimRaporlari/Günlük Saha Gelişim_Ticari Şubeler", "FileName": "{p0}_Günlük Saha Gelişim_Ticari Şubeler.pdf"}
+        ]
+      },
+      {
+        "Name": "BolgelerOnemliKalemler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "BolgelerOnemliKalemler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/BolgePerformansRaporlari", "FileName": "Bölgeler Önemli Kalemler.pdf"}
+        ]
+      },
+      {
+        "Name": "KurumsalSubelerOnemliKalemler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "KurumsalSubelerOnemliKalemler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/KurumsalSubelerPerformansRaporlari", "FileName": "Kurumsal Şubeler Önemli Kalemler.pdf"}
+        ]
+      },
+      {
+        "Name": "OzelSubelerOnemliKalemler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "OzelSubelerOnemliKalemler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/OzelSubelerPerformansRaporlari", "FileName": "Özel Şubeler Önemli Kalemler.pdf"}
+        ]
+      },
+      {
+        "Name": "TicariSubelerOnemliKalemler",
+        "Enabled": false,
+        "Description": "Eski kodda yorum satırındaydı (kullanılmıyordu).",
+        "FileNameContains": "TicariSubelerOnemliKalemler",
+        "Targets": [
+          {"WebPath": "Standard", "Path": "/TicariSubelerPerformansRaporlari", "FileName": "Ticari Şubeler Önemli Kalemler.pdf"}
+        ]
       }
     ]
   }

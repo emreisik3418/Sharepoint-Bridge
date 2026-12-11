@@ -78,11 +78,12 @@ Testler de aynı dosyayı kullandığı için yeni bir rapora `LegacyBehaviorTes
 
 ## Canlıya almadan önce doldurulacaklar
 
-1. **appsettings.json → DocumentService:** `service.properties` içindeki `endpoint`, `siteUrl`, `userId`, `webPath`, `webPathPerformans`.
+1. **appsettings.json → DocumentService:** `service.properties` içindeki `endpoint`, `siteUrl`, `userId`.
+   (`webPath=/argus` ve `webPathPerformans=/performans` girildi.)
 2. **appsettings.json → Bridge:** `locations.properties` içindeki `filePath` (InboxFolder) ve `backupPath` (BackupFolder).
-3. **reports.json:** `TODO: service.properties -> path_XXX` yazan her `Path` alanına `service.properties`'teki `path_XXX` değerini girin.
-4. **Enabled: false olan tanımlar:** ekran görüntülerinde eksik kalan kısımlar (aşağıya bakın).
-5. **WSDL:** `IDocumentServiceContract.cs` içindeki parametre adlarını WSDL ile karşılaştırın (aşağıya bakın).
+3. **WSDL:** `IDocumentServiceContract.cs` içindeki parametre adlarını WSDL ile karşılaştırın (aşağıya bakın).
+
+`reports.json` içindeki tüm klasör yolları `service.properties`'teki `path_*` değerlerinden dolduruldu.
 
 ## WSDL / IDocumentService
 
@@ -136,16 +137,17 @@ Servis hesabının Inbox, Backup, Failed ve Unmatched klasörlerinde okuma/yazma
   `reports.json`'da `FileName` alanını değiştirin (tanımın `Description` alanında yazıyor).
 - Günlük Takip raporlarının standart yüklemesinin sonucu eski kodda yok sayılıyordu; yeni yapıda bu hedef `Required: false`.
 
-## Açık sorular (ekran görüntülerinde görünmeyen kısımlar)
+## Açık sorular
 
-1. `acquirePath` zincirinin `StratejikUrunPrimleri` ile `MusteriBazindaVadesizKrediRasyosuTicari` arasındaki kısmı.
-   `SpreadPDFRaporu`, `StratejikAylikUrunPrimleri`, `VadeAraliklarinaGoreMevduatGelisimi` muhtemelen orada; şimdilik `Enabled: false`.
-2. `acquireName` zincirinin `GunlukTakipRaporuTicariMerkezler` ile `TLYP...` arasındaki kısmı.
-   `MusteriBazindaVadesizKrediRasyosu*` ve `KayseriTicariMerkezVadeliMevduat` için varsayılan `{p0}_{p2}` kullanıldı.
-3. `uploadNewFiles` içindeki iki `if` koşulunun sağa taşan kısmı. Hangi raporların "Performans + Standart", hangilerinin
-   "yalnızca Performans" olduğu buradan belirleniyor. Varsayım: 4 Günlük Takip raporu ikili, diğer performans raporları yalnızca Performans.
-4. Günlük Takip raporlarının standart (`acquirePath`) klasörü var mı? Şimdilik bu hedefler `Enabled: false`.
-5. `SegmentBazindaTLVadesizRaporu` için performans klasörü tanımlı değil; şimdilik `Enabled: false`.
+1. **Yalnızca service.properties'te görülen raporlar:** Vadeli Mevduat Hacim Aralıkları (~50 şube/bölge), SLA analizleri,
+   Executive Summary vb. Bunlar için `acquireName` kodunu görmediğim için varsayılan ad kuralı (`{p0}_{p2}`) kullanıldı.
+   Eski kodda bu raporlara özel ad verildiyse ilgili `FileName` alanlarını güncelleyin.
+2. **Hangi raporlar iki yere yükleniyor:** `uploadNewFiles` içindeki koşulların sağa taşan kısmı görünmedi.
+   Varsayım: 4 Günlük Takip raporu Performans + Standart (standart `Required: false`), diğer performans raporları yalnızca Performans.
+3. **SegmentBazindaTLVadesizRaporu:** `acquirePathPerformans` bu rapor için `null` döndürüyor; şimdilik `Enabled: false`.
+4. **Güney Ege / Ege:** `GuneyEgeBolgeVadeliMevduat` adı `EgeBolgeVadeliMevduat` metnini içerir. Katalogda Güney Ege önce geldiği için
+   doğru klasöre gider. Eski kodda sıra properties'teki gibiyse Güney Ege dosyaları Ege klasörüne gidiyor olabilir.
+5. Günlük Saha Gelişim ve Önemli Kalemler raporları eski kodda yorum satırındaydı; katalogda `Enabled: false` olarak duruyor.
 
 ## Sonraki adımlar
 

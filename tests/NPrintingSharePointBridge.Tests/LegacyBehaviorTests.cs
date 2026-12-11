@@ -22,10 +22,6 @@ public sealed class LegacyBehaviorTests
     }
 
     [Theory]
-    [InlineData("20241210_0700_GunlukTakipRaporuBolgeler.pdf", "/BolgePerformansRaporlari", "Günlük Takip Raporu_Bölgeler.pdf")]
-    [InlineData("20241210_0700_GunlukTakipRaporuKurumsalSubeler.pdf", "/KurumsalSubelerPerformansRaporlari", "Günlük Takip Raporu_Kurumsal Şubeler.pdf")]
-    [InlineData("20241210_0700_GunlukTakipRaporuOzelSubeler.pdf", "/OzelSubelerPerformansRaporlari", "Günlük Takip Raporu_Özel Şubeler.pdf")]
-    [InlineData("20241210_0700_GunlukTakipRaporuTicariMerkezler.pdf", "/TicariSubelerPerformansRaporlari", "Günlük Takip Raporu_Ticari Merkez.pdf")]
     [InlineData("20241210_0700_BolgelerCBveRM.pdf", "/BolgePerformansRaporlari", "Bölgeler ÇB ve RM Raporu.pdf")]
     [InlineData("20241210_0700_AktifMusteriKucuk.pdf", "/BolgePerformansRaporlari", "Aktif Müşteri Küçük 7500.pdf")]
     [InlineData("20241210_0700_BolgeHedefOnemliKalemler.pdf", "/BolgePerformansRaporlari", "Bölge - Hedef Önemli Kalemler.pdf")]
@@ -68,8 +64,43 @@ public sealed class LegacyBehaviorTests
     }
 
     [Theory]
+    [InlineData("20241210_0700_GunlukTakipRaporuBolgeler.pdf", "/BolgePerformansRaporlari", "Günlük Takip Raporu_Bölgeler")]
+    [InlineData("20241210_0700_GunlukTakipRaporuKurumsalSubeler.pdf", "/KurumsalSubelerPerformansRaporlari", "Günlük Takip Raporu_Kurumsal Şubeler")]
+    [InlineData("20241210_0700_GunlukTakipRaporuOzelSubeler.pdf", "/OzelSubelerPerformansRaporlari", "Günlük Takip Raporu_Özel Şubeler")]
+    [InlineData("20241210_0700_GunlukTakipRaporuTicariMerkezler.pdf", "/TicariSubelerPerformansRaporlari", "Günlük Takip Raporu_Ticari Merkez")]
+    public void Gunluk_takip_reports_go_to_performans_and_optionally_to_standard(string fileName, string perfPath, string name)
+    {
+        var plan = BuildPlan(fileName);
+
+        Assert.Equal(2, plan.Count);
+        Assert.Equal(TestCatalog.PerformansWebPath, plan[0].WebPath);
+        Assert.Equal(perfPath, plan[0].Path);
+        Assert.Equal(name + ".pdf", plan[0].FileName);
+        Assert.True(plan[0].Required);
+
+        Assert.Equal(TestCatalog.StandardWebPath, plan[1].WebPath);
+        Assert.Equal("/GunlukYonetimRaporlari/" + name, plan[1].Path);
+        Assert.Equal("20241210_" + name + ".pdf", plan[1].FileName);
+        Assert.False(plan[1].Required);
+    }
+
+    [Theory]
+    [InlineData("20241210_0700_BolgeRaporu.pdf", "/GunlukYonetimRaporlari/Haftalık Gelişim Raporu_Bölgeler")]
+    [InlineData("20241210_0700_StratejikUrunPrimleri.pdf", "/HaftalikYonetimRaporlari/Stratejik Ürün Primleri")]
+    [InlineData("20241210_0700_MusteriBazindaVadesizKrediRasyosuKobi.pdf", "/AylikYonetimRaporlari/Müşteri Bazında Vadesiz - Kredi Rasyosu_KOBI")]
+    [InlineData("20241210_0700_EgeBolgeVadeliMevduat.pdf", "/GunlukYonetimRaporlari/Ege Bölge TL-YP Vadeli Mevduat Hacim Aralıkları")]
+    [InlineData("20241210_0700_GuneyEgeBolgeVadeliMevduat.pdf", "/GunlukYonetimRaporlari/Güney Ege Bölge TL-YP Vadeli Mevduat Hacim Aralıkları")]
+    [InlineData("20241210_0700_TeknolojiOperasyonSlaAnalizi.pdf", "/AylikYonetimRaporlari/TEKNOLOJİ_OPERASYON_SLA_ANALİZİ")]
+    public void Standard_reports_use_service_properties_paths(string fileName, string expectedPath)
+    {
+        var request = Assert.Single(BuildPlan(fileName));
+
+        Assert.Equal(expectedPath, request.Path);
+    }
+
+    [Theory]
     [InlineData("20241210_0700_SegmentBazindaTLVadesizRaporu.pdf")]
-    [InlineData("20241210_0700_SpreadPDFRaporu.pdf")]
+    [InlineData("20241210_0700_GunlukSahaGelisimBolgeler.pdf")]
     [InlineData("20241210_0700_BilinmeyenRapor.pdf")]
     public void Disabled_or_unknown_reports_do_not_match(string fileName)
     {

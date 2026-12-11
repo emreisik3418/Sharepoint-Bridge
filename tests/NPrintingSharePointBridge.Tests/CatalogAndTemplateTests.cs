@@ -58,16 +58,14 @@ public sealed class CatalogAndTemplateTests
     }
 
     [Fact]
-    public void Shipped_catalog_is_structurally_valid_apart_from_values_to_fill_in()
+    public void Shipped_catalog_is_valid()
     {
         var validator = new ReportCatalogValidator(
             new StaticOptionsMonitor<DocumentServiceOptions>(TestCatalog.DocumentService()));
 
         var result = validator.Validate(null, TestCatalog.LoadShippedCatalog());
 
-        // Tek beklenen hata türü: service.properties'ten girilecek path_* değerleri.
-        Assert.True(result.Failed);
-        Assert.All(result.Failures!, failure => Assert.Contains(ReportCatalogValidator.Placeholder, failure));
+        Assert.True(result.Succeeded, result.FailureMessage);
     }
 
     [Fact]
