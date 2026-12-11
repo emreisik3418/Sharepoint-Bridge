@@ -23,7 +23,8 @@ tests/
 
 1. `FolderWatcherService`, Inbox klasörünü `FileSystemWatcher` ile dinler. Olay kaçırılmasına karşı klasörü dakikada bir de tarar.
 2. Dosyanın boyutu sabitlenip kilidi kalkınca (NPrinting yazmayı bitirince) işleme alınır.
-3. `ReportMatcher`, dosya adını `reports.json`'daki tanımlarla sırayla karşılaştırır. İlk eşleşen tanım kullanılır.
+3. `ReportMatcher`, dosya adını `reports.json`'daki tanımlarla karşılaştırır. Regex tanımları önceliklidir; `FileNameContains`
+   tanımlarından en uzun (en özel) eşleşen kazanır. Bu yüzden dosyadaki sıra sonucu etkilemez.
 4. `UploadPlanBuilder`, tanımdaki her hedef için yol, dosya adı ve `Title|...` parametresini şablondan üretir.
 5. Her hedefe yükleme yapılır (varsayılan 3 deneme). Zorunlu hedeflerin hepsi başarılıysa dosya `Backup`'a taşınır ve kayıt yazılır.
    Değilse `Failed` klasörüne, hiçbir tanımla eşleşmeyen dosya ise `Unmatched` klasörüne taşınır.
@@ -34,6 +35,11 @@ tests/
 ## Yeni rapor eklemek
 
 `reports.json` dosyasındaki `Reports` dizisine bir kayıt ekleyin. Dosya kaydedildiğinde servis yeniden başlatılmadan devreye girer.
+
+Dosya, takip kolaylığı için önce WebPath'e (Standard, Performans), sonra hedef yolun kök klasörüne
+(`/AylikYonetimRaporlari`, `/GunlukYonetimRaporlari`, ...) ve rapor adına göre sıralıdır; gruplar arasında boş satır vardır.
+Sıra eşleşmeyi etkilemediği için yeni raporu ait olduğu grupta alfabetik sıradaki yerine eklemeniz yeterli.
+Aynı `FileNameContains` değerinin iki aktif raporda kullanılması doğrulamada hata verir.
 
 ```json
 {
@@ -145,8 +151,8 @@ Servis hesabının Inbox, Backup, Failed ve Unmatched klasörlerinde okuma/yazma
 2. **Hangi raporlar iki yere yükleniyor:** `uploadNewFiles` içindeki koşulların sağa taşan kısmı görünmedi.
    Varsayım: 4 Günlük Takip raporu Performans + Standart (standart `Required: false`), diğer performans raporları yalnızca Performans.
 3. **SegmentBazindaTLVadesizRaporu:** `acquirePathPerformans` bu rapor için `null` döndürüyor; şimdilik `Enabled: false`.
-4. **Güney Ege / Ege:** `GuneyEgeBolgeVadeliMevduat` adı `EgeBolgeVadeliMevduat` metnini içerir. Katalogda Güney Ege önce geldiği için
-   doğru klasöre gider. Eski kodda sıra properties'teki gibiyse Güney Ege dosyaları Ege klasörüne gidiyor olabilir.
+4. **Güney Ege / Ege:** `GuneyEgeBolgeVadeliMevduat` adı `EgeBolgeVadeliMevduat` metnini içerir. Yeni yapıda en uzun eşleşme
+   kazandığı için doğru klasöre gider. Eski kodda sıra properties'teki gibiyse Güney Ege dosyaları Ege klasörüne gidiyor olabilir.
 5. Günlük Saha Gelişim ve Önemli Kalemler raporları eski kodda yorum satırındaydı; katalogda `Enabled: false` olarak duruyor.
 
 ## Sonraki adımlar

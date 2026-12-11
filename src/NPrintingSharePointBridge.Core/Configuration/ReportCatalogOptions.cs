@@ -8,7 +8,10 @@ public sealed class ReportCatalogOptions
 {
     public const string SectionName = "ReportCatalog";
 
-    /// <summary>Sıra önemlidir: dosya adıyla eşleşen İLK aktif tanım kullanılır.</summary>
+    /// <summary>
+    /// Sıra önemli değildir: regex tanımları önceliklidir, FileNameContains tanımlarından en uzun eşleşen kazanır.
+    /// Takip kolaylığı için dosya WebPath ve kök klasöre göre gruplanmış tutulur.
+    /// </summary>
     public List<ReportDefinition> Reports { get; set; } = new();
 }
 

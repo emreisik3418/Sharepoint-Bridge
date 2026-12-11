@@ -9,6 +9,12 @@ public sealed record ReportMatch(ReportDefinition Report, IReadOnlyDictionary<st
 /// <summary>
 /// Dosya adını katalogdaki rapor tanımlarıyla eşleştirir. Eski kodun if/else zincirlerinin yerini alır.
 /// Katalog IOptionsMonitor ile okunduğu için reports.json değişiklikleri anında yansır.
+/// <para>
+/// Kurallar (reports.json'daki sıra önemli değildir):
+/// 1) FileNamePattern (regex) tanımları önceliklidir; birden fazla regex eşleşirse dosyada önce gelen kazanır.
+/// 2) FileNameContains tanımlarından EN UZUN eşleşen kazanır. Örn. "GuneyEgeBolgeVadeliMevduat" dosyası
+///    hem "EgeBolgeVadeliMevduat" hem "GuneyEgeBolgeVadeliMevduat" ile eşleşir; daha özel olan seçilir.
+/// </para>
 /// </summary>
 public sealed class ReportMatcher(IOptionsMonitor<ReportCatalogOptions> catalog)
 {
@@ -17,20 +23,12 @@ public sealed class ReportMatcher(IOptionsMonitor<ReportCatalogOptions> catalog)
 
     public ReportMatch? Match(string fileName)
     {
+        ReportDefinition? bestContains = null;
+
         foreach (var report in catalog.CurrentValue.Reports)
         {
             if (!report.Enabled)
             {
-                continue;
-            }
-
-            if (!string.IsNullOrEmpty(report.FileNameContains))
-            {
-                if (fileName.Contains(report.FileNameContains, StringComparison.Ordinal))
-                {
-                    return new ReportMatch(report, NoGroups);
-                }
-
                 continue;
             }
 
@@ -41,10 +39,19 @@ public sealed class ReportMatcher(IOptionsMonitor<ReportCatalogOptions> catalog)
                 {
                     return new ReportMatch(report, ExtractNamedGroups(match));
                 }
+
+                continue;
+            }
+
+            if (!string.IsNullOrEmpty(report.FileNameContains)
+                && fileName.Contains(report.FileNameContains, StringComparison.Ordinal)
+                && (bestContains is null || report.FileNameContains.Length > bestContains.FileNameContains!.Length))
+            {
+                bestContains = report;
             }
         }
 
-        return null;
+        return bestContains is null ? null : new ReportMatch(bestContains, NoGroups);
     }
 
     private static IReadOnlyDictionary<string, string> ExtractNamedGroups(Match match)

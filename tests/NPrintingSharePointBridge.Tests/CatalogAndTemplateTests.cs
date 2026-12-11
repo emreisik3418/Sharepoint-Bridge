@@ -58,6 +58,23 @@ public sealed class CatalogAndTemplateTests
     }
 
     [Fact]
+    public void Most_specific_contains_definition_wins_regardless_of_order()
+    {
+        var catalog = new ReportCatalogOptions
+        {
+            Reports =
+            {
+                new ReportDefinition { Name = "Ege", FileNameContains = "EgeBolgeVadeliMevduat" },
+                new ReportDefinition { Name = "GuneyEge", FileNameContains = "GuneyEgeBolgeVadeliMevduat" },
+            },
+        };
+        var matcher = new ReportMatcher(new StaticOptionsMonitor<ReportCatalogOptions>(catalog));
+
+        Assert.Equal("GuneyEge", matcher.Match("20241210_0700_GuneyEgeBolgeVadeliMevduat.pdf")?.Report.Name);
+        Assert.Equal("Ege", matcher.Match("20241210_0700_EgeBolgeVadeliMevduat.pdf")?.Report.Name);
+    }
+
+    [Fact]
     public void Shipped_catalog_is_valid()
     {
         var validator = new ReportCatalogValidator(
@@ -77,6 +94,7 @@ public sealed class CatalogAndTemplateTests
             {
                 new ReportDefinition { Name = "A", FileNameContains = "A", FileNamePattern = "A", Targets = { new UploadTargetDefinition { Path = "/x", FileName = "a.pdf" } } },
                 new ReportDefinition { Name = "A", FileNameContains = "B", Targets = { new UploadTargetDefinition { WebPath = "Yok", Path = "/x", FileName = "{p0.pdf" } } },
+                new ReportDefinition { Name = "D", FileNameContains = "B", Targets = { new UploadTargetDefinition { Path = "/x", FileName = "d.pdf" } } },
                 new ReportDefinition { Name = "C", FileNamePattern = "([", Targets = { new UploadTargetDefinition { Required = false, Path = "/x", FileName = "c.pdf" } } },
             },
         };
@@ -91,5 +109,6 @@ public sealed class CatalogAndTemplateTests
         Assert.Contains(failures, f => f.Contains("süslü parantez"));
         Assert.Contains(failures, f => f.Contains("geçersiz regex"));
         Assert.Contains(failures, f => f.Contains("Required=true"));
+        Assert.Contains(failures, f => f.Contains("zaten 'A' raporunda"));
     }
 }

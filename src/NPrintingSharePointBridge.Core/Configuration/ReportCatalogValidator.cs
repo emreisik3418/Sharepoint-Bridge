@@ -19,6 +19,7 @@ public sealed class ReportCatalogValidator(IOptionsMonitor<DocumentServiceOption
         var errors = new List<string>();
         var webPaths = documentService.CurrentValue.WebPaths;
         var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var containsKeys = new Dictionary<string, string>(StringComparer.Ordinal);
 
         foreach (var (key, value) in webPaths)
         {
@@ -52,6 +53,11 @@ public sealed class ReportCatalogValidator(IOptionsMonitor<DocumentServiceOption
             if (hasContains == hasPattern)
             {
                 errors.Add($"{label}: FileNameContains veya FileNamePattern alanlarından tam olarak biri dolu olmalı.");
+            }
+
+            if (hasContains && !hasPattern && !containsKeys.TryAdd(report.FileNameContains!, label))
+            {
+                errors.Add($"{label}: FileNameContains '{report.FileNameContains}' zaten '{containsKeys[report.FileNameContains!]}' raporunda kullanılıyor.");
             }
 
             if (hasPattern)
